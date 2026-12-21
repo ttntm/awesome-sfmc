@@ -87,6 +87,7 @@
 - [Good Email Code](https://www.goodemailcode.com) (Best practice email code snippets)
 - [AboutMy.email](https://aboutmy.email) (Email best practice testing tool)
 - [VS Code: SFMC Language Service](https://marketplace.visualstudio.com/items?itemName=joernberkefeld.sfmc-language)
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. ReMynd Teams gives teams weekly reports on replaceable busywork and workflows; stored on your computer by default.
 
 #### Code Snippets & Scripts
 
